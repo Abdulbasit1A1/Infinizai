@@ -1,0 +1,39 @@
+.header{
+    padding: 20px 60px;
+    position: fixed;
+    width: 100%;
+    backdrop-filter: blur(10px) saturate (150%);
+    z-index: 1000;
+}
+.header:hover{
+    background:linear-gradient( to right, #000000e0 ,#57B8FF  );
+}
+.header-top{
+   display: flex;
+   align-items: center;
+    justify-content: space-between;
+}
+.header-top-medium a{
+text-decoration: none;
+color: white;
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 26px;
+}
+.header-top-medium{
+    display: flex;
+    gap: 60px;
+}
+.header-top-right button{
+    border: 1px solid #ffffff;
+    color: #FFFFFF;
+    padding: 16px 31px;
+    background-color: transparent;
+}
+.header-top-right{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}

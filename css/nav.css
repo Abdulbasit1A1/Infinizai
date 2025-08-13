@@ -1,0 +1,66 @@
+.dark #nav {
+  background: linear-gradient(to right,  #000000E0 50%, #57B8FF 50%);
+}
+
+.dark #nav * {
+  color: white  !important;
+}
+#mode-btn{
+    background: transparent;
+    width: 60px;
+    border: none;
+    cursor: pointer;
+}
+.header-nav{
+  display: flex;
+}
+#nav{
+  margin-top: 320px;
+  padding-bottom: 250px;
+}
+.nav-right{
+    padding-left: 60px;
+}
+.nav-left h1{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 72px;
+line-height: 86px;
+text-transform: capitalize;
+margin-top: 16px;
+margin-bottom: 43px;
+}
+.nav-left p{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 28px;
+color: #999999;
+margin-bottom: 53px;
+}
+.nv-left{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.nav-left button{
+  padding: 21px 34px;
+  background-color: #57B8FF;
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 28px;
+text-transform: capitalize;
+border: none;
+}
+.nav-left h4{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 28px;
+
+}

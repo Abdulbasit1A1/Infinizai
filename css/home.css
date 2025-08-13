@@ -1,0 +1,39 @@
+.dark #Home {
+  background: #FDD04A;
+}
+
+.dark #Home * {
+  color: #222730 !important;
+}
+#mode-btn{
+    background: transparent;
+    width: 60px;
+    border: none;
+    cursor: pointer;
+}
+.home-bottom {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding-bottom: 130px;
+}
+.home-medium h3{
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 58px;
+text-align: center;
+text-transform: capitalize;
+padding-top: 128px;
+margin-bottom: 44px;
+}
+.home-medium  p{
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 26px;
+text-align: center;
+margin-bottom: 41px;
+}

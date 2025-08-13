@@ -1,0 +1,85 @@
+.dark #About {
+  background-image: url(/images/about/fortinate.png);
+}
+
+.dark #About * {
+  color: white  !important;
+}
+#mode-btn{
+    background: transparent;
+    width: 60px;
+    border: none;
+    cursor: pointer;
+}
+#About{
+  padding-top: 131px;
+}
+.about-top img{
+  padding-left: 525px;
+}
+.about-top h1{
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+line-height: 74px;
+text-align: center;
+text-transform: capitalize;
+margin-bottom: 39px;
+}
+.about-top h3{
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 32px;
+text-align: center;
+
+}
+.about-cards img{
+  height: 100%;
+}
+.about-bottom-cards-1{
+  display: flex;
+  align-items: center;
+  margin-top: 64px;
+  gap: 35px;
+}
+.about-bottom-cards-2{
+  display: flex;
+  align-items: center;
+  margin-top: 32px;
+  gap: 35px;
+  padding-bottom: 130px;
+}
+.about-cards{
+  width: 642.45849609375px;
+height: 212px;
+opacity: 1;
+top: -0.42px;
+border: 1px solid #FFFFFF26;
+padding: 35px 39px;
+border-radius: 20px;
+background-color: #FFFFFF26;
+}
+.abt-cards{
+  display: flex;
+}
+.about-cards h4{
+  padding-left: 18px;
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+line-height: 42px;
+text-transform: capitalize;
+}
+.about-cards h6{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 28px;
+padding-left: 50px;
+margin-top: 19px;
+}

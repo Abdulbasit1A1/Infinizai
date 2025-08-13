@@ -1,0 +1,54 @@
+.dark #Team {
+  background: black;
+}
+
+.dark #Team * {
+  color: white  !important;
+}
+#mode-btn{
+    background: transparent;
+    width: 60px;
+    border: none;
+    cursor: pointer;
+}
+#Team{
+  padding-top: 86px;
+}
+.sc-team{
+  display: flex;
+}
+.team-left h1{
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+line-height: 74px;
+text-transform: capitalize;
+margin-bottom: 38px;
+margin-top: 12px;
+}
+.team-left h5{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 30px;
+margin-bottom: 54px;
+}
+.team-left button{
+  padding: 21px 34px;
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 28px;
+text-transform: capitalize;
+background-color: #57B8FF;
+border: none;
+}
+.team-right video{
+  width: 492px;
+height: 650px;
+margin-left: 70px;
+padding-bottom: 180px;
+}

@@ -1,0 +1,57 @@
+.dark footer {
+  background-image: url(/images/pages/bakround.png);
+}
+
+.dark footer * {
+  color: black  !important;
+}
+#mode-btn{
+    background: transparent;
+    width: 60px;
+    border: none;
+    cursor: pointer;
+}
+footer{
+  padding-top: 130px;
+  padding-bottom: 130px;
+}
+.bottom h1{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 72px;
+line-height: 82px;
+text-align: center;
+color: #141820;
+margin-bottom: 33px;
+}
+.bottom h5{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 28px;
+text-align: center;
+color: #555555;
+margin-bottom: 45px;
+}
+.inp{
+  display: flex;
+  justify-content: center;
+}
+.bottom input{
+  padding: 21px 216px 21px 13px;
+  border: 1px solid #CCCCCC
+}
+.inp button{
+  padding: 0px 8px;
+  background-color: #57B8FF;
+  font-family: Orbitron;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+line-height: 28px;
+text-align: center;
+color: white;
+border: none;
+}

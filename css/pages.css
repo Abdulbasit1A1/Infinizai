@@ -1,0 +1,96 @@
+.dark #Pages {
+  background: black;
+}
+
+.dark #Pages * {
+  color: white  !important;
+}
+#mode-btn{
+    background: transparent;
+    width: 60px;
+    border: none;
+    cursor: pointer;
+}
+.pages-top-left{
+  padding-top: 75px;
+}
+.pages-left{
+padding-top: 25px;
+}
+.pages-top-left h2{
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+line-height: 74px;
+text-transform: capitalize;
+margin-top: 12px;
+margin-bottom: 68px;
+}
+.pages-top-left h6{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 18px;
+color: #57bbff;
+margin-top: 44px;
+margin-bottom: 28px;
+}
+.pages-top-right button{
+  padding: 21px 34px;
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 17px;
+line-height: 28px;
+text-transform: capitalize;
+background-color: #57bbff;
+border: none;
+margin-left: 420px;
+margin-top: 220px;
+margin-bottom: 74px;
+}
+.pages-top-left h3{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 36px;
+line-height: 46px;
+text-transform: capitalize;
+
+}
+.pg-bottom-1{
+  display: flex;
+  gap: 24px;
+  margin-bottom: 60px;
+}
+.pg-bottom-2{
+display: flex;
+  gap: 24px;
+}
+.pages-top-right h6{
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 16px;
+color: #57bbff;
+margin-top: 30px;
+margin-bottom: 20px;
+}
+.pages-top-right h4{
+  font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+line-height: 34px;
+text-transform: capitalize;
+}
+.pagges{
+  display: flex;
+  gap: 24px;
+}
+.hyperx img{
+  width: 100%;
+}

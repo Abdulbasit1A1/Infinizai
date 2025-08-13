@@ -1,0 +1,20 @@
+.dark #Shop {
+  background: black;
+}
+
+.dark #Shop * {
+  color: white  !important;
+}
+#mode-btn{
+    background: transparent;
+    width: 60px;
+    border: none;
+    cursor: pointer;
+}
+.photos{
+  display: flex;
+}
+.photos img{
+  width: 450px;
+height: 732px;
+}
