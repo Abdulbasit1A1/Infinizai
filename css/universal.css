@@ -22,6 +22,23 @@
     width: 60px;
     border: none;
     cursor: pointer;
-}body,html{
+}
+
+body,html{
   overflow-x: hidden;
+}
+@media(max-width:900px){
+html,body{
+  flex-wrap:wrap;
+  display: flex;
+  justify-content: center;
+}
+}
+@media(max-width:800px){
+body img{
+  flex-wrap:wrap;
+  display: flex;
+  justify-content: center;
+  max-width: 100%;
+}
 }

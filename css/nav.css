@@ -64,3 +64,24 @@ font-size: 18px;
 line-height: 28px;
 
 }
+@media(max-width:900px){
+.nv-left{
+  flex-wrap:wrap;
+  font-size: 10px;
+  text-align: center;
+}
+}
+@media(max-width:900px){
+.nav-left{
+  flex-wrap:wrap;
+  font-size: 10px;
+
+}
+}
+@media(max-width:900px){
+.header-nav{
+  flex-wrap:wrap;
+  display: flex;
+  justify-content: center;
+}
+}

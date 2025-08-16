@@ -2,7 +2,7 @@
     padding: 20px 60px;
     position: fixed;
     width: 100%;
-    backdrop-filter: blur(10px) saturate (150%);
+    backdrop-filter: blur(10px);
     z-index: 1000;
 }
 .header:hover{
@@ -36,4 +36,17 @@ line-height: 26px;
     display: flex;
     align-items: center;
     gap: 24px;
+}
+@media(max-width:900px){
+.header-top{
+  flex-wrap:wrap;
+  display: flex;
+  justify-content: center;
+}
+}
+@media(max-width:500px){
+.header-top-right{
+  flex-wrap:wrap;
+  display: none;
+}
 }
